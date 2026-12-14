@@ -3,6 +3,7 @@
 Global parent for Maven artifact hierarchy for AEM projects. Defines AEM-specific plugins and general Maven settings.
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.wcm.maven/io.wcm.maven.aem-global-parent)](https://repo1.maven.org/maven2/io/wcm/maven/io.wcm.maven.aem-global-parent/)
+[![Maven Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm.maven%3Aio.wcm.maven.aem-global-parent'%5D.downloads&label=downloads)](https://repo1.maven.org/maven2/io/wcm/maven/io.wcm.maven.aem-global-parent/)
 
 
 ### Overview
